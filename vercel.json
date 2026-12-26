@@ -1,7 +1,3 @@
 {
-  "cleanUrls": true,
-  "trailingSlash": false,
-  "rewrites": [
-    { "source": "/((?!sitemap.xml|robots.txt|ads.txt|favicon.ico|google.*).*)", "destination": "/index.html" }
-  ]
+  "rewrites": [{ "source": "/:path*", "destination": "/index.html" }]
 }
